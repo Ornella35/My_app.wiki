@@ -6,4 +6,4 @@ Program wystwietla ich BMI(wskaznik masy ciała), minimalną zdrową wagę, idea
 Aplikacja musiała rowniez wystwietlic historie uzytkownika i sledzenie utraty wagi.
 
 Język Programowania: Java. 
-Oprogramowanie: Android studio.
+Oprogramowanie: Android stud
